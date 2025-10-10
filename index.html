@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AL DESKUIDO INK</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+<link
+
+rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+<!--Titulo Style-->
+<style>
+  .font-blackletter { font-family: 'Pirata One', serif; } 
+  .ink-stroke {
+    color: #440707;               
+    -webkit-text-stroke: 1.5px #fafafa; 
+  }
+</style>
+
+  </head>
+
+<body class="bg-gradient-to-b from-gray-900 via-gray-800 to-black text-white">
+
+    <div
+      class="flex flex-col md:flex-row items-center justify-between w-full max-w-6xl p-10 gap-16"
+    >
+      <!--TÍTULO -->
+
+<div
+  class="text-center md:text-left md:w-1/2 flex flex-col justify-center items-center md:items-start"
+>
+  <h1 class="font-blackletter ink-stroke text-7xl md:text-8xl tracking-tight">
+    AL DESKUiDO iNK
+  </h1>
+
+  <!-- Ícono de Instagram -->
+  <a
+    href=https://www.instagram.com/aldescuido.ink/#
+    target="_blank"
+    class="mt-4 text-5xl text-white-600 hover:text-red-800 transition-colors duration-300" 
+  >
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+</div>
+      <!--FORMULARIO -->
+      <form
+        class="bg-gray-800 p-8 rounded-2xl shadow-lg w-full md:w-1/2 space-y-8"
+      >
+        <!-- EMAIL -->
+        <div class="relative z-0 w-full group">
+          <input
+            type="email"
+            id="floating_email"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-400 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_email"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0"
+          >
+            EMAIL
+          </label>
+        </div>
+
+        <!-- NOMBRE Y APELLIDO -->
+        <div class="grid md:grid-cols-2 md:gap-8">
+          <div class="relative z-0 w-full group">
+            <input
+              type="text"
+              id="floating_first_name"
+              class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-400 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+              placeholder=" "
+              required
+            />
+            <label
+              for="floating_first_name"
+              class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0"
+            >
+              NOMBRE
+            </label>
+          </div>
+
+          <div class="relative z-0 w-full group">
+            <input
+              type="text"
+              id="floating_last_name"
+              class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-400 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+              placeholder=" "
+              required
+            />
+            <label
+              for="floating_last_name"
+              class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0"
+            >
+              APELLIDO
+            </label>
+          </div>
+        </div>
+
+        <!-- IDEA -->
+        <div>
+          <label
+            for="message"
+            class="block mb-2 text-sm font-medium text-gray-300"
+            >TU IDEA</label
+          >
+          <textarea
+            id="message"
+            rows="4"
+            class="block p-3 w-full text-sm text-white bg-gray-700 rounded-lg border border-gray-600 focus:ring-blue-500 focus:border-blue-500"
+            placeholder="¡Cuéntanos tu idea!"
+          ></textarea>
+        </div>
+
+        <!-- TELÉFONO -->
+        <div class="relative z-0 w-full group">
+          <input
+            type="tel"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            id="floating_phone"
+            class="block py-3 px-0 w-full text-sm text-white bg-transparent border-0 border-b-2 border-gray-400 appearance-none focus:outline-none focus:ring-0 focus:border-blue-500 peer"
+            placeholder=" "
+            required
+          />
+          <label
+            for="floating_phone"
+            class="absolute text-sm text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0"
+          >
+            TELÉFONO
+          </label>
+        </div>
+<!-- IMAGEN DE REFERENCIA -->
+<div>
+  <label
+    for="reference_image"
+    class="block mb-2 text-sm font-medium text-gray-300"
+  >
+    IMAGEN DE REFERENCIA 
+
+  <input
+    type="file"
+    id="reference_image"
+    name="reference_image"
+    accept="image/*"
+    class="block w-full text-sm text-gray-300 border border-gray-600 rounded-lg cursor-pointer bg-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-600 file:text-white hover:file:bg-blue-700"
+  />
+
+  <p class="mt-2 text-xs text-gray-400">
+    Puedes subir una imagen de referencia o diseño.
+  </p>
+</div>
+
+        <!-- BOTÓN -->
+        <button
+          type="submit"
+          class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg shadow-md transition duration-300"
+        >
+          ENVIAR
+        </button>
+      </form>
+    </div>
+  </body>
+</html>
+
